@@ -1,1 +1,2 @@
-print("kakak")
+
+name = input("name:")
